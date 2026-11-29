@@ -40,7 +40,7 @@ Mac App Store판 0.5.0 · [English](#english)
 
 문의할 때 앱 버전과 macOS 버전, 선택한 동작, 예상한 결과와 실제 결과, 표시된 오류 문구를 알려주세요. 파일 이름이나 경로는 `테스트/예시.pdf`처럼 바꿔 주세요. 스크린샷은 이름·경로·이메일 등 개인 정보를 가릴 수 있을 때만 첨부하세요. 실제 문서, 암호, 인증 코드, 결제 정보는 보내지 마세요. [PCSSAK 고객지원에 이메일 보내기](mailto:pcssak@pcssak.com)
 
-문의는 Cloudflare Email Routing을 통해 개인용 Gmail로 전달됩니다. PCSSAK은 답변 후 문의 메일과 첨부를 메일함에서 삭제하며 별도 문의 기록을 보관하지 않습니다. 일반 삭제한 메일과 첨부는 Gmail 휴지통에 최대 30일간 남을 수 있습니다.
+지원 메일은 Cloudflare를 거쳐 개인용 Gmail로 전달되며 대한민국 밖에서 처리될 수 있습니다. 일반 문의가 끝나면 PCSSAK은 받은 메일, 보낸 답변과 첨부를 삭제하고 Gmail 휴지통에서도 영구 삭제합니다. 법령상 보관해야 하는 기록과 제공업체의 로그·백업에 관한 내용은 [개인정보처리방침](MAC-STORE-PRIVACY-v0.5.0.md#korean)에서 확인하세요.
 
 <a name="english"></a>
 
@@ -86,4 +86,4 @@ In Biuja, open **Settings → Privacy and terms**, then choose **Privacy notice*
 
 Include the app version, macOS version, the action you took, what you expected, what happened and any error message. Replace personal filenames or paths with examples such as `Test/Example.pdf`. Only attach screenshots if you can obscure personal information such as names, paths and email addresses. Please leave out original documents, passwords, verification codes and payment details. [Email PCSSAK support](mailto:pcssak@pcssak.com)
 
-Cloudflare Email Routing forwards support messages to a personal Gmail account. After replying, PCSSAK deletes the message and its attachments from the support mailbox and keeps no separate inquiry archive. Messages and attachments deleted normally may remain in Gmail Trash for up to 30 days.
+Cloudflare forwards support messages to a personal Gmail inbox, and your email may be processed outside Korea. When a routine inquiry is resolved, PCSSAK deletes the messages received, replies sent and attachments, and permanently removes them from Gmail Trash. The [privacy policy](MAC-STORE-PRIVACY-v0.5.0.md#english) explains legally required records and service providers’ logs and backups.
